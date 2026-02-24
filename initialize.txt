@@ -1,0 +1,4 @@
+Open vs code
+open project folder
+open terminal
+run: venv\Scripts\activate
