@@ -2,3 +2,8 @@ Open vs code
 open project folder
 open terminal
 run: venv\Scripts\activate
+
+To run the Pinpoint Challenge:
+Run python main.py
+Ensure both HR CSV and RBI CSV are cleaned successfully
+Run pyhon game.py
